@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DJ Daddy Jerkface — Promotions</title>
+  <meta name="description" content="DJ Daddy Jerkface Promotions — high-energy dance remixes, club-ready sets, and nonstop neon vibes." />
+
+  <style>
+    :root{
+      --bg0:#07070a;
+      --bg1:#0d0a16;
+      --txt:#f5f7ff;
+      --muted:rgba(245,247,255,.75);
+      --cyan:#00f5ff;
+      --pink:#ff2bd6;
+      --purple:#7a2cff;
+      --glass:rgba(255,255,255,.06);
+      --border:rgba(255,255,255,.14);
+      --shadow: 0 18px 70px rgba(0,0,0,.55);
+      --radius:18px;
+      --max:1100px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      color:var(--txt);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background:
+        radial-gradient(900px 500px at 10% 10%, rgba(0,245,255,.18), transparent 60%),
+        radial-gradient(900px 500px at 90% 20%, rgba(255,43,214,.16), transparent 60%),
+        radial-gradient(900px 500px at 50% 90%, rgba(122,44,255,.18), transparent 60%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      overflow-x:hidden;
+    }
+
+    /* subtle animated grain */
+    .grain{
+      pointer-events:none;
+      position:fixed; inset:-50%;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='260' height='260' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
+      mix-blend-mode:overlay;
+      animation: drift 10s linear infinite;
+      transform:translateZ(0);
+    }
+    @keyframes drift{
+      0%{transform:translate(-2%, -2%)}
+      100%{transform:translate(2%, 2%)}
+    }
+
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:22px}
+    .nav{
+      position:sticky; top:0;
+      z-index:10;
+      backdrop-filter: blur(12px);
+      background: linear-gradient(180deg, rgba(7,7,10,.78), rgba(7,7,10,.35));
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+    .nav-inner{
+      max-width:var(--max);
+      margin:0 auto;
+      padding:14px 22px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      letter-spacing:.4px;
+    }
+    .logo{
+      width:42px; height:42px; border-radius:12px;
+      border:1px solid rgba(255,255,255,.18);
+      background: radial-gradient(circle at 30% 30%, rgba(0,245,255,.35), transparent 55%),
+                  radial-gradient(circle at 70% 70%, rgba(255,43,214,.28), transparent 55%),
+                  rgba(255,255,255,.06);
+      box-shadow: 0 0 30px rgba(0,245,255,.15), 0 0 40px rgba(255,43,214,.10);
+      display:grid; place-items:center;
+      font-weight:900;
+    }
+    .brand-title{
+      font-weight:900;
+      text-transform:uppercase;
+      font-size:13px;
+      opacity:.9;
+    }
+    .brand-sub{font-size:12px; color:var(--muted)}
+    .nav-links{
+      display:flex; gap:10px; flex-wrap:wrap; justify-content:flex-end;
+    }
+    .chip{
+      padding:9px 12px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      border-radius:999px;
+      font-size:13px;
+      color:var(--muted);
+    }
+    .chip:hover{color:var(--txt); border-color:rgba(255,255,255,.24)}
+    .cta{
+      padding:10px 14px;
+      border-radius:999px;
+      font-weight:800;
+      border:1px solid rgba(255,255,255,.22);
+      background:
+        linear-gradient(90deg, rgba(0,245,255,.18), rgba(255,43,214,.18)),
+        rgba(255,255,255,.06);
+      box-shadow: 0 0 28px rgba(0,245,255,.10), 0 0 38px rgba(255,43,214,.10);
+    }
+    .cta:hover{transform:translateY(-1px)}
+    .hero{
+      padding:48px 0 26px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: 1.25fr .75fr;
+      gap:18px;
+      align-items:stretch;
+    }
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+      border:1px solid rgba(255,255,255,.14);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      position:relative;
+    }
+    .card::before{
+      content:"";
+      position:absolute; inset:-2px;
+      background: linear-gradient(90deg, rgba(0,245,255,.18), rgba(255,43,214,.18), rgba(122,44,255,.18));
+      filter: blur(22px);
+      opacity:.55;
+      z-index:0;
+    }
+    .card > *{position:relative; z-index:1}
+    .hero-main{padding:26px}
+    .eyebrow{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:7px 12px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      color:var(--muted);
+      font-size:13px;
+      margin-bottom:14px;
+    }
+    .dot{
+      width:9px; height:9px; border-radius:999px;
+      background: var(--cyan);
+      box-shadow: 0 0 18px rgba(0,245,255,.7);
+    }
+    h1{
+      margin:0 0 12px;
+      font-size: clamp(34px, 4.2vw, 54px);
+      line-height:1.02;
+      letter-spacing:-.8px;
+      text-transform:uppercase;
+    }
+    .grad{
+      background: linear-gradient(90deg, var(--cyan), var(--pink), var(--purple));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+      filter: drop-shadow(0 0 16px rgba(0,245,255,.18));
+    }
+    .lead{
+      margin:0 0 18px;
+      color:var(--muted);
+      font-size: 16.8px;
+      line-height:1.55;
+      max-width: 62ch;
+    }
+
+    .btnrow{display:flex; gap:12px; flex-wrap:wrap; margin-top:14px}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      padding:12px 14px;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,.16);
+      background: rgba(255,255,255,.06);
+      font-weight:800;
+      letter-spacing:.2px;
+    }
+    .btn:hover{transform:translateY(-1px); border-color:rgba(255,255,255,.26)}
+    .btn.primary{
+      background: linear-gradient(90deg, rgba(0,245,255,.22), rgba(255,43,214,.22));
+      border-color: rgba(255,255,255,.22);
+      box-shadow: 0 0 26px rgba(0,245,255,.12), 0 0 34px rgba(255,43,214,.12);
+    }
+    .mini{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:12px;
+      padding:16px;
+    }
+    .mini .box{
+      padding:14px;
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(0,0,0,.22);
+    }
+    .k{
+      font-size:12px;
+      color:var(--muted);
+      text-transform:uppercase;
+      letter-spacing:.18em;
+      margin-bottom:6px;
+    }
+    .v{
+      font-size:15px;
+      font-weight:800;
+      line-height:1.3;
+    }
+    .section{
+      padding:18px 0;
+    }
+    .section h2{
+      margin:0 0 12px;
+      font-size:22px;
+      letter-spacing:-.2px;
+      text-transform:uppercase;
+    }
+    .cols{
+      display:grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap:14px;
+    }
+    @media (max-width: 900px){
+      .cols{grid-template-columns:1fr}
+    }
+    .tile{
+      padding:16px;
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+    }
+    .tile p{margin:10px 0 0; color:var(--muted); line-height:1.5}
+    .badge{
+      display:inline-block;
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:12px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      color:var(--muted);
+    }
+    .player{
+      padding:18px;
+      border-radius:16px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(0,0,0,.22);
+    }
+    .player iframe{width:100%; height:166px; border:0; border-radius:12px}
+    .footer{
+      padding:28px 0 44px;
+      color:var(--muted);
+      font-size:13px;
+      text-align:center;
+    }
+    .hr{
+      height:1px;
+      background: rgba(255,255,255,.10);
+      margin:22px 0;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <!-- optional: replace with your logo file (logo.png) -->
+        <div class="logo">DJ</div>
+        <div>
+          <div class="brand-title">DJ Daddy Jerkface</div>
+          <div class="brand-sub">Promotions • Remixes • Club Energy</div>
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <a class="chip" href="#music">Music</a>
+        <a class="chip" href="#events">Events</a>
+        <a class="chip" href="#presskit">Press Kit</a>
+        <a class="cta" href="#book">Book / Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="grid">
+        <div class="card">
+          <div class="hero-main">
+            <div class="eyebrow"><span class="dot"></span>New drops • Old-school remix culture • High voltage</div>
+            <h1><span class="grad">DJ Daddy Jerkface</span><br/>Promotions</h1>
+            <p class="lead">
+              Club-ready remixes, throwbacks that still hit, and a vibe that stays neon all night.
+              Follow for releases, sets, and event announcements. ⚡️
+            </p>
+
+            <div class="btnrow">
+              <!-- replace links -->
+              <a class="btn primary" href="mailto:booking@djdaddyjerkface.com">📩 Book Me</a>
+              <a class="btn" href="https://instagram.com/" target="_blank" rel="noreferrer">📸 Instagram</a>
+              <a class="btn" href="https://tiktok.com/" target="_blank" rel="noreferrer">🎥 TikTok</a>
+              <a class="btn" href="https://soundcloud.com/" target="_blank" rel="noreferrer">🎧 SoundCloud</a>
+            </div>
+
+            <div class="hr"></div>
+
+            <div id="music" class="player">
+              <div class="k">Featured mix</div>
+              <div class="v">Drop your SoundCloud/YouTube embed here</div>
+              <p style="margin:10px 0 12px; color:rgba(245,247,255,.72); line-height:1.5;">
+                Replace the iframe below with your real embed link.
+              </p>
+
+              <!-- Replace this iframe with your SoundCloud or YouTube embed -->
+              <iframe
+                src="https://www.youtube.com/embed/5qap5aO4i9A"
+                title="Featured Mix"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <aside class="card">
+          <div class="mini">
+            <div class="box">
+              <div class="k">Booking</div>
+              <div class="v">booking@djdaddyjerkface.com</div>
+            </div>
+            <div class="box" id="events">
+              <div class="k">Next Events</div>
+              <div class="v">Add your next 2–3 gigs here 🎛️</div>
+              <div style="margin-top:10px; color:rgba(245,247,255,.72); line-height:1.5; font-size:14px;">
+                • Mar 8 — TBD Venue (City)<br/>
+                • Mar 22 — TBD Venue (City)<br/>
+                • Apr 5 — Private Event
+              </div>
+            </div>
+            <div class="box">
+              <div class="k">Style</div>
+              <div class="v">Neon • Throwbacks • Peak-time energy</div>
+            </div>
+            <div class="box" id="presskit">
+              <div class="k">Press Kit</div>
+              <div class="v">
+                <a class="btn" style="width:100%; margin-top:10px" href="presskit.pdf" target="_blank" rel="noreferrer">
+                  📄 Download Press Kit (PDF)
+                </a>
+              </div>
+              <div style="margin-top:10px; color:rgba(245,247,255,.72); font-size:14px; line-height:1.5;">
+                (Optional) Add a file named <b>presskit.pdf</b> in the same folder.
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>What I Bring</h2>
+      <div class="cols">
+        <div class="tile">
+          <span class="badge">🔥 Peak-time sets</span>
+          <p>High-energy transitions, crowd reads, and that “one more track” momentum.</p>
+        </div>
+        <div class="tile">
+          <span class="badge">🎶 Remix culture</span>
+          <p>Classic vocal moments + modern punch. Keeping the dance remix tradition alive.</p>
+        </div>
+        <div class="tile">
+          <span class="badge">📣 Promotions</span>
+          <p>Artist features, drop announcements, and curated posts that actually feel hype.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section card" id="book">
+      <div style="padding:22px">
+        <h2 style="margin-bottom:10px">Book / Contact</h2>
+        <p style="margin:0 0 14px; color:rgba(245,247,255,.75); line-height:1.6">
+          For bookings, promos, or collabs — hit me here:
+        </p>
+
+        <div class="btnrow">
+          <a class="btn primary" href="mailto:booking@djdaddyjerkface.com">📩 booking@djdaddyjerkface.com</a>
+          <a class="btn" href="mailto:hello@djdaddyjerkface.com">✨ hello@djdaddyjerkface.com</a>
+        </div>
+
+        <p style="margin:14px 0 0; color:rgba(245,247,255,.65); font-size:14px; line-height:1.6">
+          Tip: If you don’t have those emails yet, you can change them to your personal email for now.
+        </p>
+      </div>
+    </section>
+
+    <div class="footer">
+      © <span id="y"></span> DJ Daddy Jerkface Promotions • djdaddyjerkface.com
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
